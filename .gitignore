@@ -1,0 +1,10 @@
+/logs/
+/src/*.o
+/*.md
+/*.pdf
+/.vscode/
+/PA1.pdf:Zone.Identifier
+/server
+
+!/README.md
+!/README_CN.md
